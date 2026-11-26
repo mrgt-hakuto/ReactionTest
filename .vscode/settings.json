@@ -1,0 +1,45 @@
+{
+  // ファイルネスト機能
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.expand": false,
+  "explorer.fileNesting.patterns": {
+    "package.json": "package-lock.json, .node-version",
+    "eslint.config.ts": "prettier.config.ts, stylelint.config.ts, .prettierignore",
+    ".gitignore": ".gitattributes",
+    "vite.config.ts": "tsconfig.json"
+  },
+
+  // 保存時の自動アクション
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.addMissingImports": "explicit",
+    "source.fixAll.stylelint": "explicit"
+  },
+
+  // フォーマット
+  "files.trimFinalNewlines": true,
+  "js/ts.preferences.importModuleSpecifier": "non-relative",
+  "editor.formatOnSave": true,
+  "editor.formatOnPaste": true,
+
+  // Prettier
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.useEditorConfig": true,
+  "prettier.requireConfig": true,
+
+  // ESLint
+  "eslint.validate": [
+    "html",
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact",
+    "astro"
+  ],
+
+  // Stylelint
+  "stylelint.validate": ["css", "scss", "postcss"],
+  "css.validate": false,
+  "less.validate": false,
+  "scss.validate": false
+}
