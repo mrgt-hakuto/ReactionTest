@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>単純反応速度測定</title>
+  </head>
+  <body>
+    <h1>単純反応速度測定</h1>
+    <div class="card">
+      <div class="pre-display" id="pre-display">
+        <h2>テスト内容</h2>
+        <p>
+          画面に任意の文字が表示されます。表示された瞬間、Enterキーを押すか画面をタップしてください。表示から反応までのタイムを測定します。
+        </p>
+        <p>表示する文字：</p>
+        <input class="input" type="text" placeholder="表示文字" value="Hit Now!" id="view-word" />
+        <p class="middle"><button class="button" id="test-start">スタート</button></p>
+      </div>
+      <div class="test-display" id="test-display">
+        <div class="show-box"><span id="true-show-box"></span></div>
+      </div>
+    </div>
+    <p class="middle"><a href="./index.html" class="button secondary">ホームへ戻る</a></p>
+    <script type="module" src="./scripts/style.ts"></script>
+    <script>
+      document.getElementById('test-start').addEventListener('click', testStart);
+
+      function testStart() {
+        const viewWord = document.getElementById('view-word').value;
+        if (typeof viewWord !== 'string') {
+          return;
+        }
+
+        document.getElementById('true-show-box').textContent = viewWord;
+        document.getElementById('pre-display').style.display = 'none';
+        document.getElementById('test-display').style.display = 'block';
+        console.log('a');
+      }
+    </script>
+  </body>
+</html>
