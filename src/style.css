@@ -75,3 +75,7 @@ td {
 .table-wrap {
   margin: 20px auto;
 }
+
+.index > .card {
+  margin-top: 20px;
+}

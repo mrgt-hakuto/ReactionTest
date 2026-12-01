@@ -4,29 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
-    <title>単純反応速度測定</title>
+    <title>物理照合反応速度測定１</title>
   </head>
   <body>
     <main>
-      <h1>単純反応速度</h1>
+      <h1>物理照合１</h1>
       <div class="card content">
         <!-- 説明画面 -->
         <div id="pre-display">
           <div>
             <h2>テスト内容</h2>
             <p>
-              画面に任意の文字が表示されます。表示された瞬間、Enterキーを押すか画面をタップしてください。表示から反応までのタイムを測定します。
+              画面に2つのアルファベットが表示されます。表示されたアルファベットが同一であれば、Enterキーを押すか画面をタップしてください。そうでない場合は、何もしないでください。数秒後に表示が切り替わります。表示から反応までのタイムを測定します。
             </p>
-            <fieldset class="fieldset">
-              <label class="label">表示する文字</label>
-              <input
-                class="input"
-                type="text"
-                placeholder="表示文字"
-                value="Hit Now!"
-                id="view-word"
-              />
-            </fieldset>
           </div>
           <div class="button-wrap">
             <button class="button" id="test-start">スタート</button>
@@ -36,7 +26,7 @@
         <!-- テスト画面 -->
         <div class="hide" id="test-display">
           <div class="show-box">
-            <span id="true-show-box"></span>
+            <span id="left-show-box"></span>　<span id="right-show-box"></span>
           </div>
           <progress class="progress" id="test-progress" max="10" value="0"></progress>
         </div>
@@ -108,6 +98,6 @@
       <a href="./index.html" class="button secondary to-home">ホームへ戻る</a>
     </main>
     <script type="module" src="./scripts/style.ts"></script>
-    <script type="module" src="./scripts/simpleTest.ts"></script>
+    <script type="module" src="./scripts/physicalTest.ts"></script>
   </body>
 </html>

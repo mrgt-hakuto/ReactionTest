@@ -62,7 +62,6 @@ function reactionFunction() {
   // 表示されているかチェック
   if (!display_flag) {
     missCount++;
-    console.log('miss!');
     return;
   }
 
