@@ -18,6 +18,18 @@ progress {
   margin: 0 auto;
 }
 
+table {
+  padding: 0 !important;
+}
+
+tr {
+  padding: 0 15px;
+}
+
+td {
+  text-align: right;
+}
+
 .content {
   display: flex !important;
   flex-grow: 1;
@@ -53,9 +65,13 @@ progress {
   margin: 15px auto 0;
 }
 
-.start-wrap {
+.button-wrap {
   display: flex;
   flex-grow: 1;
   align-items: center;
   justify-content: center;
+}
+
+.table-wrap {
+  margin: 20px auto;
 }
