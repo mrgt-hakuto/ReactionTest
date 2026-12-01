@@ -2,16 +2,60 @@ div.card h2 {
   margin-top: 0;
 }
 
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+main {
+  display: flex;
+  flex: 1;
+  flex-flow: column;
+}
+
+progress {
+  margin: 0 auto;
+}
+
+.content {
+  display: flex !important;
+  flex-grow: 1;
+  flex-flow: column;
+}
+
+.content > div {
+  display: flex;
+  flex-grow: 1;
+  flex-flow: column;
+}
+
 .middle {
   text-align: center;
 }
 
 .show-box {
+  flex-grow: 1;
   margin: 100px 0;
   font-size: 40px;
   text-align: center;
 }
 
-.test-display {
+.show-box > span {
   display: none;
+}
+
+.hide {
+  display: none !important;
+}
+
+.to-home {
+  margin: 15px auto 0;
+}
+
+.start-wrap {
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+  justify-content: center;
 }
